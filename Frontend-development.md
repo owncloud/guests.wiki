@@ -1,6 +1,6 @@
 ## How to set up your frontend development environment
 
-The front end section is based on the [Vue.js 2.0](https://vuejs.org/) framework. The build process is based on Webpack. To get started, you need the latest version of [node.js](https://nodejs.org) and npm installed.
+The front end section is based on the [Vue.js 2.0](https://vuejs.org/) framework. The build process is based on Webpack. To get started, you need the latest version of [node.js and npm](https://nodejs.org) installed.
 
 ***
 
